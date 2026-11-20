@@ -1,0 +1,2 @@
+# X resources (patch/xresources.c): dwm.* settings from the RESOURCE_MANAGER string, parsed by libX11 Xrm
+XRESOURCES_PATCH 1

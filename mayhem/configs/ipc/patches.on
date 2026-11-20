@@ -1,0 +1,2 @@
+# the IPC patch: JSON commands/queries/subscriptions over a unix socket (patch/ipc/, yajl)
+IPC_PATCH 1

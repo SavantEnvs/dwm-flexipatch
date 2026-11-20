@@ -1,0 +1,10 @@
+# window icons (_NET_WM_ICON), systray (XEMBED), status2d/statuscmd markup, Motif decoration hints.
+# BAR_EWMHTAGS_PATCH stays off: its setfloatinghint() passes a 4-byte unsigned int[] to XChangeProperty
+# as format-32 data, which Xlib reads as a long[] — an 8-byte stack over-read on every manage(), so the
+# target would crash on every input that maps a window.
+BAR_WINICON_PATCH 1
+BAR_SYSTRAY_PATCH 1
+BAR_STATUS_PATCH 0
+BAR_STATUS2D_PATCH 1
+BAR_STATUSCMD_PATCH 1
+DECORATION_HINTS_PATCH 1

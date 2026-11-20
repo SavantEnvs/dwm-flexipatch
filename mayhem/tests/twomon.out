@@ -1,0 +1,6 @@
+screens 2 2304x1024
+win 4 geom 704,16 574x1006 bw 1 mapped 1 wmstate 1
+win 5 geom 0,16 702x1006 bw 1 mapped 1 wmstate 1
+root active:
+root clients: 4 5
+root name:two
